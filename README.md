@@ -1,10 +1,23 @@
-[Readme.md](https://github.com/user-attachments/files/24570661/Readme.md)
+[Readme.md](https://github.com/user-attachments/files/24570688/Readme.md)
+### File Location and purpose
+
 merged.csv- This file contains data regarding TCS performance since the year 2019 (consists of OCHLV )
+
+
 tcs_strategy_final.py- Contains Code for the modelling based on performance of TCS based on past years
+
+
 sonata.csv- This file contains data regarding Sonata performance for the time period 1st November 2025-31st December 2025
+
+
 signals_jan1_8.py- File to generate Signals for the time period 1st Jan-8th Jan based on csv of sonata for the past two months
+
+
 signals_jan1_8.csv-Generated CSV file containing Signals For time period 1st Jan -8th Jan
+
+
 sonata_predict_jan1_8.py-Code to assess portfolio performance from 1st Jan-8th Jan based on integrating signaling and backtesting .
+
 
 
 
